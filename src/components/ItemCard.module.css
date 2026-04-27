@@ -1,0 +1,28 @@
+.card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+   width: 240px;  
+}
+
+
+/* 🔥 POPUP EFFECT */
+.card:hover {
+  transform: scale(1.05);   /* zoom instead of shifting */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 12px;
+  font-size: 16px;
+  text-align: center;
+}
